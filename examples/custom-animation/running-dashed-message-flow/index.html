@@ -35,8 +35,8 @@ limitations under the License.
             }
             /* Need to apply the animation to the SVG element corresponding to the line of the edge.
             Here, it's the second child, and looks like
-                "<path d="M 719.24 319.13 L 786.53 319.13" fill="none" stroke="black" stroke-width="1.78" stroke-miterlimit="10" pointer-events="stroke"></path>"
-            in the DOM*/
+                "<path d="..." fill="none" stroke="black" stroke-width="1.78" stroke-miterlimit="10" pointer-events="stroke"></path>"
+            in the DOM */
             .running-dashed > path:nth-child(2) {
                 stroke: Red;
                 stroke-dasharray: 4, 2, 1, 2;
